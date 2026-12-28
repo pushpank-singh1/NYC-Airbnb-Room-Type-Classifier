@@ -1,6 +1,6 @@
 # 🏠 NYC Airbnb Room Type Classifier
 
-> A machine learning web application that predicts whether an Airbnb listing in New York City is an **Entire Home/Apt, Private Room, or Shared Room** based on listing, location, pricing, availability, and host-related features.
+> A machine learning web application that predicts whether an Airbnb listing in New York City is an **Entire Home/Apt, Private Room, or Shared Room** based on listing, location, pricing, availability and host-related features.
 
 ---
 
